@@ -25,7 +25,7 @@ Since most simple to achieve the following tests will aim for a jump in a setup 
 ## Set up FaultyCat
 Setting up FaultyCat is pretty simple if the documentation on https://github.com/ElectronicCats/faultycat/wiki is followed. Having said that, the actual usage of the device is less in focus of the official documentation which has eventually led to creation of this post.
 
-![Faulty Cat](../img/FaultyCat.jpg "Faulty Cat")
+![Faulty Cat](https://github.com/vector247/blog/blob/main/img/FaultyCat.jpg "Faulty Cat")
 
 The device supports a manual mode using the two push-buttons on the PCB which allow to first arm the device, i.e. charge the capacitor, and when charged activate the pulse. While this mode of operation does not seem to have any way to deliver reproducible results or allow configuration, the disarming functionality of the Arming button is sometimes helpful when the operation via UART fails.
 Mentioning UART, this appears to be the most convenient mode to operate FaultyCat. Connecting with a baud rate of 115200 leads to a menu that appears to be "inspired" by PicoEMP. The menu, even if has some bugs like displaying the correct pulse power in the configuration menu, allows usage of all relevant functions of the FaultyCat and enables experimenting with it.
