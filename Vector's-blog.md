@@ -1,3 +1,3 @@
-# Vector's blog
+# Posts
 
 [Getting started with EMFI and FaultyCat](https://github.com/vector247/blog/wiki/Getting-started-with-EMFI-and-FaultyCat)
